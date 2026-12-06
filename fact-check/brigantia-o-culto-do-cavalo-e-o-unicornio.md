@@ -1,6 +1,6 @@
 <h1 align="center">✧ Fact-check: Brigantia, o Culto do Cavalo e o Unicórnio ✧</h1>
 
-<sub> `@cyprianscafe - tumblr` 30.10.2025
+<sub> `@cyprianscafe - tumblr` [30.10.2025](https://cyprianscafe.tumblr.com/post/798864478384144384/fact-check-brigantia-o-culto-do-cavalo-e-o)
 
 Encontrei esse artigo por **Tuan Cu Mhara** espalhado por aí em sites neo-pagãos. O tema é Brigantia, uma deusa relacionada e associada com Brigit. Eu esperava o de sempre, talvez um ou dois erros, mas nossa, este artigo está repleto deles!
 
