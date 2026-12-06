@@ -33,4 +33,5 @@ Sobre “Fied Nemads”, admito que não estou muito familiarizada com termos ce
 Wow, finalmente algo correto! Palmas para Forlong.
 
 #### Notas:
+
 ¹ - Fato divertido: Lívio em Ab Urbe Condita (1.12.5) conecta o nome Stator com o verbo sisto na oração de Rômulo a Júpiter feita no momento em que Rômulo jurou construir um templo: “Tira o terror dos romanos e impede sua fuga vergonhosa (deme terrorem Romanis fugamque foedam siste); aqui eu juro um templo a você, o Júpiter Permanecedor, para ser um lembrete para a posteridade de que a cidade foi salva com sua ajuda atual.”
